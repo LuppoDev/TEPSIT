@@ -22,8 +22,7 @@ public class Botteghino {
         while (nBiglietti != 0) {
             wait();
         }
-//        int biglietti = 1 + (int) (Math.random() * 5);;
-        int biglietti = 3;
+        int biglietti = 1 + (int) (Math.random() * 5);
         nBiglietti += biglietti;
         System.out.println("Biglietti riforniti! Quantità: " + biglietti);
         notifyAll();

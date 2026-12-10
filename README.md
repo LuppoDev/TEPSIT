@@ -1,178 +1,124 @@
-# 💻 Esercizi di TEPSIT
+# TEPSIT Exercise Repository
 
-Raccolta completa degli **esercizi di TEPSIT** svolti a scuola, organizzati per linguaggio e argomento.
-Ogni file contiene codice pulito, commentato e testato.
+Collection of exercises completed during the T.E.P.S.I.T. (Tecnologia E Progettazone di Sistemi Informatici e di Telecomunicazioni) course, organized by language and topic. Each file contains clean, commented, and tested code.
 
----
+## Repository Structure
 
-## 📂 Struttura della Repository
+| Directory       | Description                                              |
+|-----------------|----------------------------------------------------------|
+| Html            | HTML structure and semantic markup exercises             |
+| Css             | CSS styling and layout exercises (Flexbox, Grid, Responsive) |
+| JavaScript      | Interactive scripts, DOM manipulation, and front-end logic |
+| Java            | Java exercises (classes, algorithms, data structures)    |
+| C               | Programs in the C language                               |
 
-| Cartella       | Descrizione                                              |
-| -------------- | -------------------------------------------------------- |
-| **Html**       | Esercizi di struttura HTML e markup semantico            |
-| **Css**        | Styling e layout con CSS (Flexbox, Grid, Responsive)     |
-| **JavaScript** | Script interattivi, DOM manipulation, e logica front-end |
-| **Java**       | Esercizi Java (classi, algoritmi, strutture dati)        |
-| **C**          | Programmi in linguaggio C                                |
+## Languages and Technologies
 
----
+- **Java**: Advanced level — classes, threads, synchronization, networking, algorithms
+- **C**: Programs demonstrating pipe communication, process management
+- **HTML/CSS/JavaScript**: Web development fundamentals and intermediate topics
+- **Networking**: UDP/TCP socket programming, multi-threaded servers
 
-## 🛠️ Linguaggi e Tecnologie
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
-
-**Livello di competenza**
-
-| Avanzato                | Intermedio | Base |
-| ----------------------- | ---------- | ---- |
-| HTML5, CSS3, JavaScript | Java       | C    |
-
----
-
-## 📋 Argomenti Trattati
-
-### Fondamentali
-
-- ✅ Struttura HTML e tag semantici
-- ✅ Selettori CSS e box model
-- ✅ Variabili e tipi di dato in JavaScript
-- ✅ Funzioni e scope
-- ✅ Array e stringhe
-
-### Intermedi
-
-- ✅ Layout responsive e Media queries
-- ✅ Flexbox e CSS Grid
-- ✅ DOM Manipulation e Event Listeners
-- ✅ Programmazione a oggetti (OOP)
-- ✅ Gestione file e input/output (Java)
-
-### Avanzati
-
-- ✅ Animazioni CSS e transizioni
-- ✅ Fetch API e chiamate asincrone
-- ✅ Formulari e validazione JavaScript
-- ✅ Design patterns
-- ✅ Algoritmi complessi
-
----
-
-## 🚀 Come Usare Questa Repository
-
-### HTML + CSS + JavaScript
-
-**Metodo 1: Doppio click diretto**
-
-```bash
-# Apri semplicemente il file .html dal tuo computer
-# I file si apriranno nel browser di default
-```
-
-**Metodo 2: Con VS Code e Live Server (consigliato)**
-
-1. Apri la cartella del progetto in VS Code
-2. Installa l'estensione "Live Server" (Ritchie Chen)
-3. Clicca con il tasto destro sul file `.html`
-4. Seleziona "Open with Live Server"
-5. Il sito si aprirà automaticamente con auto-reload
+## How to Run
 
 ### Java
 
 ```bash
-# Compilare
+# Compile
 javac NomeFile.java
 
-# Eseguire
+# Execute
 java NomeClasse
 ```
 
 ### C
 
 ```bash
-# Compilare
+# Compile
 gcc -o programma file.c
 
-# Eseguire
+# Execute
 ./programma
 ```
 
----
+### HTML + CSS + JavaScript
 
-## 📝 Organizzazione dei File
+Open any `.html` file directly in a browser, or use VS Code with the "Live Server" extension for auto-reload.
 
-Ogni file segue questo naming convention:
+## Organization of Files
 
-- Nomi descrittivi in italiano o inglese
-- Codice indentato e leggibile
-- Commenti esplicativi quando necessario
-- Header con descrizione del progetto
+Each exercise follows these conventions:
 
-Esempio:
+- Descriptive names in Italian or English
+- Indented and readable code
+- Explanatory comments when necessary
+- Header with project description
+
+Example structure:
 
 ```
-Html/
-├── 01_FormBase.html
-├── 02_LayoutSemantico.html
-└── ...
-
-JavaScript/
-├── 01_EventListener.js
-├── 02_DOMManipulation.js
-└── ...
-
 Java/
 ├── Calcolatrice.java
 ├── GestioneFile.java
 └── ...
+
+Css/
+├── 01_LayoutBasico.css
+├── 02_Flexbox.css
+└── ...
 ```
 
----
+## Topics Covered
 
-## 🎯 Obiettivi Didattici
+### Java Exercises
 
-✨ Praticare lo **sviluppo front-end** (HTML, CSS, JavaScript)
-✨ Tenere traccia degli **esercizi svolti** durante il corso
-✨ Avere **esempi pronti** da usare per ripasso e progetti futuri
-✨ Migliorare la pratica con linguaggi **eterogenei**
-✨ Creare un portfolio di **codice scolastico**
+- **Threading**: Multi-threaded applications, synchronization, inter-thread communication
+  - Botteghino del cinema (ticket booth with synchronized access)
+  - Parcheggio (parking lot with mutex/lock)
+  - Sistema di prenotazione posti (seat reservation system)
+  - Indovina numero (number guessing game with server-client)
+  - Server client UDP countdown (UDP datagram communication)
+  - Server conta vocali e consonanti (TCP server counting vowels/consonants)
+  - Thread synchronization examples (join, interrupt, synchronized blocks)
 
----
+- **Networking**: Client-server applications
+  - UDP protocol with message fragmentation handling
+  - TCP socket communication with buffered I/O
+  - Multi-threaded servers handling multiple clients
 
-## ⚙️ Requisiti
+- **Concurrency**: Thread coordination, wait/notify patterns, race conditions
 
-- **HTML/CSS/JavaScript**: Un browser moderno (Chrome, Firefox, Edge, Safari)
-- **Java**: JDK 11+ installato
-- **C**: Compilatore GCC/Clang (MinGW su Windows)
-- **IDE Consigliato**: VS Code + estensioni oppure IntelliJ IDEA
+- **Classic exercises**: Fibonacci with memoization, ticket purchasing, parking lot management
 
----
+### Web Exercises
 
-## 📖 Note Importanti
+- HTML structure and semantic tags
+- CSS selectors, box model, Flexbox, and Grid layout
+- JavaScript DOM manipulation and event listeners
+- Form validation and interactive components
+- Responsive design and media queries
 
-- ✔️ Tutti i file sono scritti e testati su **Linux/Windows**
-- ✔️ Ogni esercizio è **indipendente** e può essere eseguito singolarmente
-- ✔️ I commenti nel codice sono in **italiano**
-- ✔️ Alcuni esercizi sono **semplificati per chiarezza didattica**
-- 💡 Suggerimenti e miglioramenti sono sempre ben accetti!
+## Requirements
 
----
+- **Java**: JDK 11+ installed
+- **C**: GCC or Clang compiler (MinGW on Windows)
+- **HTML/CSS/JavaScript**: Modern browser (Chrome, Firefox, Edge, Safari)
+- **IDE**: VS Code with extensions or IntelliJ IDEA
 
-## 📜 Licenza
+## Important Notes
 
-Questa repository è distribuita con licenza **MIT**.
-Puoi usare liberamente il codice per scopi didattici e personali.
+- All files are written and tested on Linux/Windows
+- Each exercise is independent and can be run singly
+- Code comments are in Italian
+- Some exercises are simplified for didactic clarity
+- This repository serves as a personal archive of completed coursework
 
----
+## License
 
-## 👤 Autore
+This repository is distributed under the **MIT License**. You may freely use the code for educational and personal purposes.
+
+## Author
 
 **LuppoTalpa** | IIS F. Corni, Modena
-📧 Contatti disponibili nel profilo GitHub
 
----
-
-**Ultimo aggiornamento**: Gennaio 2026 | **Commits**: 20+
+For contact, see the GitHub profile.
